@@ -1,0 +1,117 @@
+.contact-screen {
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.contact-card {
+  width: 100%;
+  max-width: 460px;
+}
+
+.contact-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--clay);
+  margin-bottom: 10px;
+}
+
+.contact-card h1 {
+  font-size: 30px;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+.contact-card .subtitle {
+  color: #5c6b67;
+  font-size: 14.5px;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid #e3dccb;
+  border-radius: var(--radius-md);
+  padding: 24px;
+}
+
+.contact-form .field label {
+  color: #5c6b67;
+}
+
+.contact-form .field input,
+.contact-form .field textarea {
+  background: var(--paper);
+  border: 1px solid #e3dccb;
+  color: var(--ink);
+}
+
+.contact-form .field input:focus,
+.contact-form .field textarea:focus {
+  border-color: var(--clay);
+}
+
+.contact-form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.contact-success {
+  background: var(--moss-soft);
+  border: 1px solid var(--moss);
+  color: #2e4a37;
+  padding: 18px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.contact-footer-note {
+  margin-top: 20px;
+  font-size: 12.5px;
+  color: #8a8170;
+  text-align: center;
+}
+
+.contact-footer-note a {
+  color: var(--clay);
+  text-decoration: underline;
+}
+
+.contact-header {
+  margin-bottom: 24px;
+}
+.contact-header h2 {
+  font-size: 26px;
+  margin-bottom: 6px;
+  color: var(--ink);
+}
+.contact-header p {
+  color: #5c6b67;
+  font-size: 14px;
+}
+
+.success-card {
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e3dccb;
+  border-radius: var(--radius-md);
+  padding: 48px 32px;
+}
+.success-icon {
+  font-size: 40px;
+  color: var(--moss);
+  margin-bottom: 16px;
+}
+.success-card h2 { color: var(--ink); margin-bottom: 8px; }
+.success-card p { color: #5c6b67; }
